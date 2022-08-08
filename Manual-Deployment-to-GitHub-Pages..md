@@ -1,4 +1,3 @@
-# Manual Deployment to GitHub Pages.
 https://learnvue.co/2020/09/how-to-deploy-your-vue-app-to-github-pages/
 ```
 npm run build
